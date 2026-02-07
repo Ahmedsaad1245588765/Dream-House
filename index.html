@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream House - عالم المفروشات</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --main-color: #b08968; /* لون بني ذهبي هادئ */
+            --accent-color: #7f5539;
+            --dark-color: #432818;
+            --light-bg: #fdfaf7;
+            --whatsapp-color: #25D366;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--dark-color);
+        }
+
+        /* الناف بار */
+        nav {
+            background-color: #fff;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { 
+            font-family: 'Dancing Script', cursive; 
+            font-size: 32px; 
+            color: var(--main-color);
+            letter-spacing: 1px;
+        }
+
+        .social-icons a {
+            margin: 0 12px;
+            color: var(--main-color);
+            font-size: 22px;
+            transition: all 0.3s ease;
+        }
+        .social-icons a:hover { 
+            color: var(--accent-color); 
+            transform: scale(1.2);
+        }
+
+        /* قسم المنتجات */
+        .container {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        h1 { font-weight: 700; color: var(--dark-color); margin-bottom: 10px; }
+        .subtitle { color: #888; margin-bottom: 40px; }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px;
+        }
+
+        /* صندوق المنتج */
+        .product-card {
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            transition: all 0.4s ease;
+            border: 1px solid rgba(176, 137, 104, 0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .product-image-container {
+            width: 100%;
+            height: 300px; /* ارتفاع ثابت ومناسب */
+            overflow: hidden;
+            background-color: #f0f0f0;
+        }
+
+        .product-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* الحل السحري لعدم ضياع أبعاد الصورة */
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .product-info { 
+            padding: 25px; 
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-info h3 { 
+            margin: 0 0 10px 0; 
+            font-size: 1.2rem; 
+            color: var(--dark-color);
+        }
+
+        .product-info .price { 
+            color: var(--main-color); 
+            font-weight: bold; 
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .buy-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px;
+            background-color: var(--whatsapp-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .buy-btn:hover {
+            background-color: #1eb954;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        @media (max-width: 600px) {
+            nav { flex-direction: column; gap: 10px; }
+            .container { padding-top: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Dream House</div>
+        
+        <div class="social-icons">
+            <a href="https://www.facebook.com/dream.house.Tex?locale=ar_AR" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/dream.house.tex" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/+201272610707" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>أحدث تشكيلة مفروشات</h1>
+        <p class="subtitle">فخامة التفاصيل في كل قطعة</p>
+
+        <div class="products-grid">
+            
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="p1.jpg" alt="دفايه أستك 6 قطع أطفال">
+                </div>
+                <div class="product-info">
+                    <h3>دفايه أستك 6 قطع أطفال</h3>
+                    <p class="price">---- ج.م</p>
+                    <a href="https://wa.me/+201272610707?text=استفسار عن دفاية استك 6 قطع" target="_blank" class="buy-btn">
+                        <i class="fab fa-whatsapp"></i> اطلب عبر واتساب
+                    </a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="p2.jpg" alt="دفايه أستك 6 قطع أطفال">
+                </div>
+                <div class="product-info">
+                    <h3>دفايه أستك 6 قطع أطفال</h3>
+                    <p class="price">---- ج.م</p>
+                    <a href="https://wa.me/+201272610707?text=استفسار عن دفاية استك 6 قطع" target="_blank" class="buy-btn">
+                        <i class="fab fa-whatsapp"></i> اطلب عبر واتساب
+                    </a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="p3.jpg" alt="دفايه أستك 3 قطع">
+                </div>
+                <div class="product-info">
+                    <h3>طقم سرير أستك أسترايب مستورد</h3>
+                    <p class="price">---- ج.م</p>
+                    <a href="https://wa.me/+201272610707?text=استفسار عن طقم سرير أستك أسترايب مستورد" target="_blank" class="buy-btn">
+                        <i class="fab fa-whatsapp"></i> اطلب عبر واتساب
+                    </a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="p4.jpg" alt="دفايه أستك 3 قطع">
+                </div>
+                <div class="product-info">
+                    <h3>دفايه أستك 3 قطع فلانل جاكار</h3>
+                    <p class="price">---- ج.م</p>
+                    <a href="https://wa.me/+201272610707?text=استفسار عن دفاية 3 قطع فلانل" target="_blank" class="buy-btn">
+                        <i class="fab fa-whatsapp"></i> اطلب عبر واتساب
+                    </a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="p5.jpg" alt="دفايه أستك 3 قطع">
+                </div>
+                <div class="product-info">
+                    <h3> دفايه سرير من VERSACE فلانل مطبوع</h3>
+                    <p class="price">---- ج.م</p>
+                    <a href="https://wa.me/+201272610707?text=استفسار عن دفاية سرير من VERSACE فلانل مطبوع" target="_blank" class="buy-btn">
+                        <i class="fab fa-whatsapp"></i> اطلب عبر واتساب
+                    </a>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="p6.jpg" alt="دفايه أستك 3 قطع">
+                </div>
+                <div class="product-info">
+                    <h3>لحاف فرو ريش نعام من VERSACE </h3>
+                    <p class="price">---- ج.م</p>
+                    <a href="https://wa.me/+201272610707?text=استفسار عن لحاف فرو ريش نعام من VERSACE" target="_blank" class="buy-btn">
+                        <i class="fab fa-whatsapp"></i> اطلب عبر واتساب
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
